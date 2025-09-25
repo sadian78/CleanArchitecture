@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Framework\CandleShop.Framework.Application\CandleShop.Framework.Application.csproj" />
+    <ProjectReference Include="..\CandleShop.Catalog.Domain\CandleShop.Catalog.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

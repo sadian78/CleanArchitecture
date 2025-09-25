@@ -1,0 +1,15 @@
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\bin\Debug\net9.0\CandleShop.Framework.Presentation.deps.json
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\bin\Debug\net9.0\CandleShop.Framework.Presentation.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\bin\Debug\net9.0\CandleShop.Framework.Presentation.pdb
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleShop.Framework.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleShop.Framework.Presentation.AssemblyInfoInputs.cache
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleShop.Framework.Presentation.AssemblyInfo.cs
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleShop.Framework.Presentation.csproj.CoreCompileInputs.cache
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleShop.Framework.Presentation.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\refint\CandleShop.Framework.Presentation.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleShop.Framework.Presentation.pdb
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\ref\CandleShop.Framework.Presentation.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleShop.Framework.Presentation.csproj.AssemblyReference.cache
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\bin\Debug\net9.0\CandleShop.Framework.Domain.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\bin\Debug\net9.0\CandleShop.Framework.Domain.pdb
+D:\candleShop\src\Framework\CandleShop.Framework.Presentation\obj\Debug\net9.0\CandleSh.30129C78.Up2Date

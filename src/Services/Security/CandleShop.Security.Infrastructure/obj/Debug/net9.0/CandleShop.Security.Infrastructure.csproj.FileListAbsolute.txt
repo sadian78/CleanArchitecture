@@ -1,0 +1,11 @@
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\bin\Debug\net9.0\CandleShop.Security.Infrastructure.deps.json
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\bin\Debug\net9.0\CandleShop.Security.Infrastructure.dll
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\bin\Debug\net9.0\CandleShop.Security.Infrastructure.pdb
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\CandleShop.Security.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\CandleShop.Security.Infrastructure.AssemblyInfoInputs.cache
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\CandleShop.Security.Infrastructure.AssemblyInfo.cs
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\CandleShop.Security.Infrastructure.csproj.CoreCompileInputs.cache
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\CandleShop.Security.Infrastructure.dll
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\refint\CandleShop.Security.Infrastructure.dll
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\CandleShop.Security.Infrastructure.pdb
+D:\candleShop\src\Services\Security\CandleShop.Security.Infrastructure\obj\Debug\net9.0\ref\CandleShop.Security.Infrastructure.dll

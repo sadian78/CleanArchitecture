@@ -1,0 +1,11 @@
+D:\candleShop\src\Framework\CandleShop.Framework.Application\bin\Debug\net9.0\CandleShop.Framework.Application.deps.json
+D:\candleShop\src\Framework\CandleShop.Framework.Application\bin\Debug\net9.0\CandleShop.Framework.Application.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Application\bin\Debug\net9.0\CandleShop.Framework.Application.pdb
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\CandleShop.Framework.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\CandleShop.Framework.Application.AssemblyInfoInputs.cache
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\CandleShop.Framework.Application.AssemblyInfo.cs
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\CandleShop.Framework.Application.csproj.CoreCompileInputs.cache
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\CandleShop.Framework.Application.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\refint\CandleShop.Framework.Application.dll
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\CandleShop.Framework.Application.pdb
+D:\candleShop\src\Framework\CandleShop.Framework.Application\obj\Debug\net9.0\ref\CandleShop.Framework.Application.dll

@@ -1,0 +1,46 @@
+[
+  {
+    "ContainingType": "candleShop.Web.DependencyInjection\u002B\u003C\u003Ec",
+    "Method": "\u003CUseMiddleware\u003Eb__1_0",
+    "RelativePath": "",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Root"
+    ]
+  },
+  {
+    "ContainingType": "CandleShop.Catalog.Presentation.Product.CreateProduct",
+    "Method": "CreateProductHandler",
+    "RelativePath": "Products",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CandleShop.Catalog.Presentation.Product.CreateProduct\u002BCreateProductRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Products"
+    ]
+  }
+]

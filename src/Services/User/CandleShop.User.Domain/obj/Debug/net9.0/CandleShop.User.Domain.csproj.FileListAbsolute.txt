@@ -1,0 +1,11 @@
+D:\candleShop\src\Services\User\CandleShop.User.Domain\bin\Debug\net9.0\CandleShop.User.Domain.deps.json
+D:\candleShop\src\Services\User\CandleShop.User.Domain\bin\Debug\net9.0\CandleShop.User.Domain.dll
+D:\candleShop\src\Services\User\CandleShop.User.Domain\bin\Debug\net9.0\CandleShop.User.Domain.pdb
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\CandleShop.User.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\CandleShop.User.Domain.AssemblyInfoInputs.cache
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\CandleShop.User.Domain.AssemblyInfo.cs
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\CandleShop.User.Domain.csproj.CoreCompileInputs.cache
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\CandleShop.User.Domain.dll
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\refint\CandleShop.User.Domain.dll
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\CandleShop.User.Domain.pdb
+D:\candleShop\src\Services\User\CandleShop.User.Domain\obj\Debug\net9.0\ref\CandleShop.User.Domain.dll

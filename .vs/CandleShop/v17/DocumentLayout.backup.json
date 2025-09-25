@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\candleShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93C19720-EB32-4D30-ADAB-53752F9FD739}|src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\CandleShop.Catalog.Presentation.csproj|d:\\candleshop\\src\\services\\catalog\\candleshop.catalog.presentation\\product\\createproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93C19720-EB32-4D30-ADAB-53752F9FD739}|src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\CandleShop.Catalog.Presentation.csproj|solutionrelative:src\\services\\catalog\\candleshop.catalog.presentation\\product\\createproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EC1DFD5-FBE0-41AC-A72E-76F4481A8490}|src\\Services\\candleShop.Web\\candleShop.Web.csproj|d:\\candleshop\\src\\services\\candleshop.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1EC1DFD5-FBE0-41AC-A72E-76F4481A8490}|src\\Services\\candleShop.Web\\candleShop.Web.csproj|solutionrelative:src\\services\\candleshop.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93C19720-EB32-4D30-ADAB-53752F9FD739}|src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\CandleShop.Catalog.Presentation.csproj|d:\\candleshop\\src\\services\\catalog\\candleshop.catalog.presentation\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93C19720-EB32-4D30-ADAB-53752F9FD739}|src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\CandleShop.Catalog.Presentation.csproj|solutionrelative:src\\services\\catalog\\candleshop.catalog.presentation\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32C94B2-0D80-4B93-8066-CE19471FF7BE}|src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\CandleShop.Catalog.Infrastructure.csproj|d:\\candleshop\\src\\services\\catalog\\candleshop.catalog.infrastructure\\products\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32C94B2-0D80-4B93-8066-CE19471FF7BE}|src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\CandleShop.Catalog.Infrastructure.csproj|solutionrelative:src\\services\\catalog\\candleshop.catalog.infrastructure\\products\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32C94B2-0D80-4B93-8066-CE19471FF7BE}|src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\CandleShop.Catalog.Infrastructure.csproj|d:\\candleshop\\src\\services\\catalog\\candleshop.catalog.infrastructure\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32C94B2-0D80-4B93-8066-CE19471FF7BE}|src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\CandleShop.Catalog.Infrastructure.csproj|solutionrelative:src\\services\\catalog\\candleshop.catalog.infrastructure\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EC1DFD5-FBE0-41AC-A72E-76F4481A8490}|src\\Services\\candleShop.Web\\candleShop.Web.csproj|d:\\candleshop\\src\\services\\candleshop.web\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EC1DFD5-FBE0-41AC-A72E-76F4481A8490}|src\\Services\\candleShop.Web\\candleShop.Web.csproj|solutionrelative:src\\services\\candleshop.web\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\candleShop\\src\\Services\\candleShop.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Services\\candleShop.Web\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\candleShop\\src\\Services\\candleShop.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Services\\candleShop.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-21T15:05:41.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateProduct.cs",
+              "DocumentMoniker": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Product\\CreateProduct.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Product\\CreateProduct.cs",
+              "ToolTip": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Product\\CreateProduct.cs",
+              "RelativeToolTip": "src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Product\\CreateProduct.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAawEcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:55:32.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Products\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Products\\ProductRepository.cs",
+              "ToolTip": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Products\\ProductRepository.cs",
+              "RelativeToolTip": "src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Products\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:48:23.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Extensions\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Extensions\\ServiceExtensions.cs",
+              "ToolTip": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Extensions\\ServiceExtensions.cs",
+              "RelativeToolTip": "src\\Services\\Catalog\\CandleShop.Catalog.Infrastructure\\Extensions\\ServiceExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:45:33.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\candleShop\\src\\Services\\candleShop.Web\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Services\\candleShop.Web\\DependencyInjection.cs",
+              "ToolTip": "D:\\candleShop\\src\\Services\\candleShop.Web\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Services\\candleShop.Web\\DependencyInjection.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:45:05.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Extensions\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Extensions\\ServiceExtensions.cs",
+              "ToolTip": "D:\\candleShop\\src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Extensions\\ServiceExtensions.cs",
+              "RelativeToolTip": "src\\Services\\Catalog\\CandleShop.Catalog.Presentation\\Extensions\\ServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:41:38.55Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
